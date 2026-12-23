@@ -31,10 +31,8 @@ news:
   title: "Novedades"
   # Neueste Meldung zuerst / newest first
   items:
-    - date: "Actualizado: noviembre de 2026"
-      text: "¡La web ya está disponible también en inglés y en español! Solo tenéis que pulsar una bandera arriba a la derecha."
-    - date: "Actualizado: noviembre de 2026"
-      text: "Novedades sobre el alojamiento: consultad las preguntas frecuentes"
+    - date: "Actualizado: diciembre de 2026"
+      text: "Novedades sobre el alojamiento y cómo llegar: consultad las preguntas frecuentes"
 
 schedule:
   title: "Programa"
@@ -77,13 +75,15 @@ faq:
     - q: "¿Hay código de vestimenta?"
       a: "Contra lo que mucha gente cree, se puede venir a nuestra boda sin el traje tradicional bávaro (Tracht). Poneos lo que queráis, ¡siempre que no vengáis hechos un desastre!"
     - q: "¿Dónde puedo alojarme?"
-      a: "Marcad en el formulario de confirmación que necesitáis alojamiento. Intentaremos organizarlo de forma coordinada y os diremos algo."
+      a: "Hay dos opciones: el <strong>Lechpark Hotel</strong> en Untermeitingen, donde hemos reservado un cupo de habitaciones para vosotros, y los nuevos <strong>Skyrise Apartments</strong> en Langerringen, que desde hace poco se pueden reservar en Booking.com. Encontraréis todos los detalles en la siguiente pregunta."
     - q: "¿Hay que ser católico para entrar en la iglesia?"
       a: "Lo sabréis si empezáis a arder en cuanto piséis la iglesia."
     - q: "¿Qué hay de comer?"
       a: "Entrante y plato principal; el resto, de momento, es sorpresa. Después de la iglesia habrá algo contundente para picar."
     - q: "¿Cómo funciona lo del alojamiento?"
-      a: "Hay dos opciones para dormir en el mismo Langerringen: un hotel que todavía no ha abierto y tres apartamentos vacacionales. Ya hemos consultado con ambos y hay sitio de sobra para todos. Decidnos si os vais a quedar a dormir y nosotros nos encargamos de organizarlo. Ahora mismo, los alojamientos exigen una estancia mínima de dos noches. Para quienes solo quieran quedarse una noche, hemos reservado un cupo de habitaciones en otro hotel cercano: basta con indicarlo al confirmar la asistencia. Para quienes vengan de lejos y lleguen ya la noche del viernes, estamos preparando un pequeño encuentro informal."
+      a: "En el Lechpark Hotel hemos reservado un cupo de habitaciones para la noche del 6 al 7 de marzo de 2027. Solo tenéis que llamar o escribir un correo al hotel e indicar el código <strong>“Sommernachtswalzer”</strong>.<br><br><strong>Lechpark Hotel</strong><br>Lagerlechfelder Str. 28, 86836 Untermeitingen<br>Teléfono: <a href='tel:+4982329980'>+49 8232 9980</a><br>Correo electrónico: <a href='mailto:info@lechpark-hotel.de'>info@lechpark-hotel.de</a><br>Web: <a href='https://lechpark-hotel.de' target='_blank' rel='noopener noreferrer'>lechpark-hotel.de</a><br>Precio: 105 € por habitación y noche (individual o doble)<br>Reserva y cancelación hasta el: 27/02/2027<br><br>Organizaremos coches compartidos y lanzaderas entre el hotel y la celebración.<br><br><strong>Alternativa, sobre todo para dos noches:</strong> los Skyrise Apartments, Am Römergut 6, en Langerringen, que se pueden reservar en Booking.com. Están a unos 45 minutos a pie de la iglesia. Aquí no hay cupo, así que tenéis que reservar vosotros mismos."
+    - q: "¿Puedo llegar en tren?"
+      a: "¡Claro que sí! Os recogemos encantados en la estación de Schwabmünchen, Kaufering o Buchloe. Avisadnos con antelación."
 
 gallery:
   alt: "Magdalena y Josef"

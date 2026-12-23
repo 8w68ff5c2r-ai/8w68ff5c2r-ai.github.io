@@ -585,3 +585,8 @@ footer a{
 .news-box + .news-box{
     margin-top:20px;
 }
+
+/* Links inside FAQ answers (hotel phone, email, website) */
+details a{
+    color:var(--primary);
+}

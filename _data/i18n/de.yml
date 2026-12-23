@@ -31,10 +31,8 @@ news:
   title: "Neuigkeiten"
   # Neueste Meldung zuerst / newest first
   items:
-    - date: "Stand: November 2026"
-      text: "Die Website gibt es jetzt auch auf Englisch und Spanisch – einfach oben rechts auf eine Flagge tippen."
-    - date: "Stand: November 2026"
-      text: "Update zur Übernachtung - vgl. FAQ"
+    - date: "Stand: Dezember 2026"
+      text: "Update zur Übernachtung und Anreise – siehe FAQ"
 
 schedule:
   title: "Ablauf"
@@ -77,13 +75,15 @@ faq:
     - q: "Dresscode?"
       a: "Entgegen populärer Annahmen ist es durchaus möglich, unsere Hochzeit nicht in Tracht zu besuchen - Ziehts an was ihr wollts, solangs net zu g’schlampert is!"
     - q: "Wo kann ich übernachten?"
-      a: "Bitte kreuzt bei der Anmeldung an dass ihr eine Übernachtungsgelegenheit braucht - wir versuchen uns koordiniert darum zu kümmern und melden uns!"
+      a: "Es gibt zwei Möglichkeiten: das <strong>Lechpark Hotel</strong> in Untermeitingen, wo wir ein Zimmerkontingent für euch geblockt haben, und die neuen <strong>Skyrise Apartments</strong> in Langerringen, die seit Kurzem über Booking.com buchbar sind. Alle Details findet ihr bei der nächsten Frage."
     - q: "Muss ich katholisch sein, um die Kirche zu betreten?"
       a: "Das merkt ihr wenn ihr in Flammen aufgeht, sobald ihr den Kirchenboden betretet."
     - q: "Was gibt es zu essen?"
       a: "Vorspeise und Hauptspeise. Der Rest bleibt noch eine Überraschung. Nach der Kirche ist eine deftige Kleinigkeit geplant."
-    - q: "Wie funktioniert das für mich mit der Übernachtung ?"
-      a: "Es gibt zwei Übernachtungsmöglichkeiten direkt in Langerringen - ein Hotel, dass noch nicht eröffnet hat und 3 Ferienwohnungen. Wir haben bei beiden schon angefragt und es gibt genügend Kapazitäten für alle. Gebt uns bitte Bescheid, ob ihr übernachtet und wir kümmern uns zentral. Die aktuelle Unterkünfte haben eine Mindestaufenthaltsdauer von 2 Nächten. Für alle, die nur eine Nacht übernachten wollen, haben wir in einem anderen Hotel in der Nähe ein Kontingent reserviert – bitte einfach bei der Anmeldung mit angeben. Wir planen aktuell für die weit angereisten, die schon von Freitag auf Samstag übernachten ein kleines gemütliches Beisammensein."
+    - q: "Wie funktioniert das für mich mit der Übernachtung?"
+      a: "Im Lechpark Hotel haben wir für die Nacht vom 06. auf den 07.03.2027 ein Zimmerkontingent reserviert. Ruft einfach im Hotel an oder schreibt eine Mail und nennt das Kennwort <strong>„Sommernachtswalzer“</strong>.<br><br><strong>Lechpark Hotel</strong><br>Lagerlechfelder Str. 28, 86836 Untermeitingen<br>Telefon: <a href='tel:+4982329980'>08232 9980</a><br>E-Mail: <a href='mailto:info@lechpark-hotel.de'>info@lechpark-hotel.de</a><br>Website: <a href='https://lechpark-hotel.de' target='_blank' rel='noopener noreferrer'>lechpark-hotel.de</a><br>Preis: 105 € pro Zimmer und Nacht (Einzel- oder Doppelzimmer)<br>Buchbar und stornierbar bis: 27.02.2027<br><br>Zwischen Hotel und Feier organisieren wir Fahrgemeinschaften und Shuttles.<br><br><strong>Alternative, vor allem für zwei Nächte:</strong> die Skyrise Apartments, Am Römergut 6 in Langerringen, buchbar über Booking.com. Zu Fuß sind es ca. 45 Minuten zur Kirche. Hier gibt es kein Kontingent, bitte bucht also selbst."
+    - q: "Kann ich mit dem Zug anreisen?"
+      a: "Freilich! Wir holen euch gerne vom Bahnhof Schwabmünchen, Kaufering oder Buchloe ab. Gebt uns einfach vorher Bescheid."
 
 gallery:
   alt: "Magdalena und Josef"

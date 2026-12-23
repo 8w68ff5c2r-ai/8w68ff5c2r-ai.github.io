@@ -32,10 +32,8 @@ news:
   title: "News"
   # Neueste Meldung zuerst / newest first
   items:
-    - date: "Last updated: November 2026"
-      text: "Braw news: the website's now in English and Spanish too. Just tap a flag in the top right corner."
-    - date: "Last updated: November 2026"
-      text: "Accommodation update – have a look at the FAQ."
+    - date: "Last updated: December 2026"
+      text: "Update on accommodation and getting here – have a look at the FAQ."
 
 schedule:
   title: "The Day"
@@ -78,13 +76,15 @@ faq:
     - q: "Dress code?"
       a: "Despite what you might have heard, you don't need Tracht (traditional Bavarian dress) to come along. Wear whatever you like – just don't turn up looking like you've been dragged through a hedge backwards."
     - q: "Where can I stay?"
-      a: "Dinnae worry about where to sleep. Just pick “Accommodation needed” on the RSVP form. We're sorting it out for everyone and we'll be in touch."
+      a: "Dinnae worry, there are two options: the <strong>Lechpark Hotel</strong> in Untermeitingen, where we've reserved a block of rooms for you, and the new <strong>Skyrise Apartments</strong> in Langerringen, which you can now book on Booking.com. All the details are in the next question."
     - q: "Do I have to be Catholic to set foot in the church?"
       a: "You'll find out soon enough. If you burst into flames on the doorstep, that's a no."
     - q: "What's on the menu?"
       a: "A starter and a main course – the rest is still a surprise. After the church, there'll be something hearty to keep you going."
     - q: "How does the accommodation work?"
-      a: "There are two places to stay right in Langerringen: a hotel that hasn't opened yet, and three holiday flats. We've spoken to both, and there's plenty of room for everyone. Just tell us if you'd like to stay over and we'll organise it all – nae bother. Right now there's a minimum stay of two nights. Only staying the one night? We've reserved a block of rooms at another hotel nearby – just mention it when you RSVP. If you're coming from far away and arriving on the Friday night, we're planning a cosy wee get-together."
+      a: "We've reserved a block of rooms at the Lechpark Hotel for the night of 6 to 7 March 2027. Just phone or email the hotel and give the booking code <strong>“Sommernachtswalzer”</strong>.<br><br><strong>Lechpark Hotel</strong><br>Lagerlechfelder Str. 28, 86836 Untermeitingen<br>Phone: <a href='tel:+4982329980'>+49 8232 9980</a><br>Email: <a href='mailto:info@lechpark-hotel.de'>info@lechpark-hotel.de</a><br>Website: <a href='https://lechpark-hotel.de' target='_blank' rel='noopener noreferrer'>lechpark-hotel.de</a><br>Price: €105 per room per night (single or double)<br>Book or cancel by: 27 February 2027<br><br>We'll organise car shares and shuttles between the hotel and the wedding – nae bother.<br><br><strong>Alternative, especially for two nights:</strong> the Skyrise Apartments, Am Römergut 6 in Langerringen, bookable on Booking.com. It's about a 45-minute walk to the church. There's no block of rooms here, so please book it yourself."
+    - q: "Can I come by train?"
+      a: "Aye, of course! We're happy to pick you up from Schwabmünchen, Kaufering or Buchloe station. Just let us know beforehand."
 
 gallery:
   alt: "Magdalena and Josef"
